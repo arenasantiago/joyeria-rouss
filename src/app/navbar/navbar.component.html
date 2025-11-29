@@ -1,0 +1,61 @@
+<nav class="navbar-top sticky top-0 z-50 shadow-lg">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <!-- Logo -->
+      <div class="flex-shrink-0">
+        <a routerLink="/" class="text-2xl font-serif font-bold text-gold-925-500 hover:text-gold-925-400 transition-colors">
+          ✨ Joyería Rous
+        </a>
+      </div>
+
+      <!-- Desktop Menu -->
+      <div class="hidden md:flex space-x-8">
+        <a routerLink="/" routerLinkActive="text-gold-925-500" [routerLinkActiveOptions]="{ exact: true }" class="text-white hover:text-gold-925-400 transition-colors">
+          Inicio
+        </a>
+        <a routerLink="/catalog" routerLinkActive="text-gold-925-500" class="text-white hover:text-gold-925-400 transition-colors">
+          Catálogo
+        </a>
+        <a routerLink="/about" routerLinkActive="text-gold-925-500" class="text-white hover:text-gold-925-400 transition-colors">
+          Nosotros
+        </a>
+        <a routerLink="/contact" routerLinkActive="text-gold-925-500" class="text-white hover:text-gold-925-400 transition-colors">
+          Contacto
+        </a>
+      </div>
+
+      <!-- Cart & Admin -->
+      <div class="flex items-center space-x-4">
+        <a routerLink="/cart" class="relative text-white hover:text-gold-925-400 transition-colors">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path>
+          </svg>
+          <span class="absolute -top-2 -right-2 bg-jewel-accent text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
+            {{ cartCount }}
+          </span>
+        </a>
+        <a routerLink="/admin" class="hidden lg:inline-block px-4 py-2 rounded bg-gold-925-500 text-white hover:bg-gold-925-600 transition-colors text-sm font-medium">
+          Admin
+        </a>
+      </div>
+
+      <!-- Mobile Menu Button -->
+      <button (click)="toggleMobileMenu()" class="md:hidden text-white p-2">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div *ngIf="mobileMenuOpen" class="md:hidden bg-jewel-dark border-t border-silver-950-700">
+      <div class="px-2 pt-2 pb-3 space-y-1">
+        <a routerLink="/" (click)="toggleMobileMenu()" class="block px-3 py-2 rounded text-white hover:bg-silver-950-800">Inicio</a>
+        <a routerLink="/catalog" (click)="toggleMobileMenu()" class="block px-3 py-2 rounded text-white hover:bg-silver-950-800">Catálogo</a>
+        <a routerLink="/about" (click)="toggleMobileMenu()" class="block px-3 py-2 rounded text-white hover:bg-silver-950-800">Nosotros</a>
+        <a routerLink="/contact" (click)="toggleMobileMenu()" class="block px-3 py-2 rounded text-white hover:bg-silver-950-800">Contacto</a>
+        <a routerLink="/admin" (click)="toggleMobileMenu()" class="block px-3 py-2 rounded text-white hover:bg-silver-950-800">Admin</a>
+      </div>
+    </div>
+  </div>
+</nav>
