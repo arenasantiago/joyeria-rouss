@@ -1,45 +1,45 @@
-<div class="min-h-screen bg-white">
+<div class="min-h-screen bg-neutral-50">
   <div *ngIf="!orderCreated; else successMessage" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-    <h1 class="font-serif text-4xl font-bold mb-8 text-jewel-dark">Checkout</h1>
+    <h1 class="font-serif text-4xl font-bold mb-8 text-brand-green-dark">Checkout</h1>
 
     <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
       <!-- Formulario -->
       <div class="lg:col-span-2">
         <form (ngSubmit)="submitOrder()" class="space-y-8">
           <!-- Datos Personales -->
-          <div class="border-b border-silver-950-200 pb-8">
-            <h2 class="font-serif text-2xl font-semibold text-jewel-dark mb-6">Datos Personales</h2>
+          <div class="border-b border-neutral-200 pb-8">
+            <h2 class="font-serif text-2xl font-semibold text-brand-green-dark mb-6">Datos Personales</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
-                <label class="block text-sm font-medium text-jewel-dark mb-2">Nombre Completo</label>
+                <label class="block text-sm font-medium text-brand-green-dark mb-2">Nombre Completo</label>
                 <input
                   [(ngModel)]="orderForm.customerName"
                   name="customerName"
                   type="text"
-                  class="w-full px-4 py-2 border border-silver-950-300 rounded focus:outline-none focus:border-gold-925-500"
+                  class="w-full px-4 py-2 border border-neutral-300 rounded focus:outline-none focus:border-brand-blue-500"
                   placeholder="Juan Pérez"
                   required
                 >
               </div>
               <div>
-                <label class="block text-sm font-medium text-jewel-dark mb-2">Email</label>
+                <label class="block text-sm font-medium text-brand-green-dark mb-2">Email</label>
                 <input
                   [(ngModel)]="orderForm.customerEmail"
                   name="customerEmail"
                   type="email"
-                  class="w-full px-4 py-2 border border-silver-950-300 rounded focus:outline-none focus:border-gold-925-500"
+                  class="w-full px-4 py-2 border border-neutral-300 rounded focus:outline-none focus:border-brand-blue-500"
                   placeholder="juan@example.com"
                   required
                 >
               </div>
             </div>
             <div class="mt-4">
-              <label class="block text-sm font-medium text-jewel-dark mb-2">Teléfono</label>
+              <label class="block text-sm font-medium text-brand-green-dark mb-2">Teléfono</label>
               <input
                 [(ngModel)]="orderForm.customerPhone"
                 name="customerPhone"
                 type="tel"
-                class="w-full px-4 py-2 border border-silver-950-300 rounded focus:outline-none focus:border-gold-925-500"
+                class="w-full px-4 py-2 border border-neutral-300 rounded focus:outline-none focus:border-brand-blue-500"
                 placeholder="+56 9 XXXX XXXX"
                 required
               >
@@ -47,15 +47,15 @@
           </div>
 
           <!-- Dirección -->
-          <div class="border-b border-silver-950-200 pb-8">
-            <h2 class="font-serif text-2xl font-semibold text-jewel-dark mb-6">Dirección de Envío</h2>
+          <div class="border-b border-neutral-200 pb-8">
+            <h2 class="font-serif text-2xl font-semibold text-brand-green-dark mb-6">Dirección de Envío</h2>
             <div>
-              <label class="block text-sm font-medium text-jewel-dark mb-2">Dirección Completa</label>
+              <label class="block text-sm font-medium text-brand-green-dark mb-2">Dirección Completa</label>
               <textarea
                 [(ngModel)]="orderForm.shippingAddress"
                 name="shippingAddress"
                 rows="4"
-                class="w-full px-4 py-2 border border-silver-950-300 rounded focus:outline-none focus:border-gold-925-500"
+                class="w-full px-4 py-2 border border-neutral-300 rounded focus:outline-none focus:border-brand-blue-500"
                 placeholder="Calle, número, departamento, ciudad, región, código postal"
                 required
               ></textarea>
@@ -63,10 +63,10 @@
           </div>
 
           <!-- Método de Pago -->
-          <div class="border-b border-silver-950-200 pb-8">
-            <h2 class="font-serif text-2xl font-semibold text-jewel-dark mb-6">Método de Pago</h2>
+          <div class="border-b border-neutral-200 pb-8">
+            <h2 class="font-serif text-2xl font-semibold text-brand-green-dark mb-6">Método de Pago</h2>
             <div class="space-y-3">
-              <label class="flex items-center p-4 border border-silver-950-200 rounded hover:border-gold-925-500 cursor-pointer">
+              <label class="flex items-center p-4 border border-neutral-200 rounded hover:border-brand-blue-500 cursor-pointer">
                 <input
                   [(ngModel)]="orderForm.paymentMethod"
                   name="paymentMethod"
@@ -75,11 +75,11 @@
                   class="mr-3"
                 >
                 <div>
-                  <div class="font-medium text-jewel-dark">Webpay</div>
-                  <div class="text-sm text-silver-950-600">Transferencia bancaria en línea segura</div>
+                  <div class="font-medium text-brand-green-dark">Webpay</div>
+                  <div class="text-sm text-neutral-600">Transferencia bancaria en línea segura</div>
                 </div>
               </label>
-              <label class="flex items-center p-4 border border-silver-950-200 rounded hover:border-gold-925-500 cursor-pointer">
+              <label class="flex items-center p-4 border border-neutral-200 rounded hover:border-brand-blue-500 cursor-pointer">
                 <input
                   [(ngModel)]="orderForm.paymentMethod"
                   name="paymentMethod"
@@ -88,11 +88,11 @@
                   class="mr-3"
                 >
                 <div>
-                  <div class="font-medium text-jewel-dark">Transferencia Bancaria</div>
-                  <div class="text-sm text-silver-950-600">Deposita en nuestra cuenta bancaria</div>
+                  <div class="font-medium text-brand-green-dark">Transferencia Bancaria</div>
+                  <div class="text-sm text-neutral-600">Deposita en nuestra cuenta bancaria</div>
                 </div>
               </label>
-              <label class="flex items-center p-4 border border-silver-950-200 rounded hover:border-gold-925-500 cursor-pointer">
+              <label class="flex items-center p-4 border border-neutral-200 rounded hover:border-brand-blue-500 cursor-pointer">
                 <input
                   [(ngModel)]="orderForm.paymentMethod"
                   name="paymentMethod"
@@ -101,8 +101,8 @@
                   class="mr-3"
                 >
                 <div>
-                  <div class="font-medium text-jewel-dark">Efectivo contra Entrega</div>
-                  <div class="text-sm text-silver-950-600">Paga al recibir el paquete</div>
+                  <div class="font-medium text-brand-green-dark">Efectivo contra Entrega</div>
+                  <div class="text-sm text-neutral-600">Paga al recibir el paquete</div>
                 </div>
               </label>
             </div>
@@ -112,7 +112,7 @@
           <button
             type="submit"
             [disabled]="isProcessing"
-            class="w-full px-6 py-4 bg-gold-925-500 text-white rounded-lg hover:bg-gold-925-600 transition-colors font-semibold text-lg disabled:bg-silver-950-400 disabled:cursor-not-allowed"
+            class="w-full px-6 py-4 bg-brand-blue-500 text-white rounded-lg hover:bg-brand-blue-600 transition-colors font-semibold text-lg disabled:bg-neutral-400 disabled:cursor-not-allowed btn btn-primary"
           >
             {{ isProcessing ? 'Procesando...' : 'Confirmar Pedido' }}
           </button>
@@ -121,42 +121,42 @@
 
       <!-- Resumen -->
       <div class="lg:col-span-1">
-        <div class="bg-silver-950-100 p-6 rounded-lg sticky top-24">
-          <h2 class="font-serif text-2xl font-semibold mb-6 text-jewel-dark">Resumen de Compra</h2>
+        <div class="bg-neutral-100 p-6 rounded-lg sticky top-24">
+          <h2 class="font-serif text-2xl font-semibold mb-6 text-brand-green-dark">Resumen de Compra</h2>
 
-          <div class="space-y-4 mb-6 border-b border-silver-950-300 pb-4">
+          <div class="space-y-4 mb-6 border-b border-neutral-300 pb-4">
             <div *ngFor="let item of cartItems" class="text-sm">
-              <div class="flex justify-between text-jewel-dark mb-1">
+              <div class="flex justify-between text-brand-green-dark mb-1">
                 <span>{{ item.product.name }}</span>
               </div>
-              <div class="flex justify-between text-silver-950-600 text-xs">
+              <div class="flex justify-between text-neutral-600 text-xs">
                 <span>{{ item.quantity }} x ${{ (item.product.price | number: '1.0-0') }}</span>
                 <span>${{ ((item.product.price * item.quantity) | number: '1.0-0') }}</span>
               </div>
             </div>
           </div>
 
-          <div class="space-y-3 mb-6 border-b border-silver-950-300 pb-4">
-            <div class="flex justify-between text-jewel-dark">
+          <div class="space-y-3 mb-6 border-b border-neutral-300 pb-4">
+            <div class="flex justify-between text-brand-green-dark">
               <span>Subtotal:</span>
               <span>${{ (subtotal | number: '1.0-0') }}</span>
             </div>
-            <div class="flex justify-between text-jewel-dark">
+            <div class="flex justify-between text-brand-green-dark">
               <span>Envío:</span>
               <span>${{ (shipping | number: '1.0-0') }}</span>
             </div>
-            <div class="flex justify-between text-jewel-dark">
+            <div class="flex justify-between text-brand-green-dark">
               <span>IVA (19%):</span>
               <span>${{ (tax | number: '1.0-0') }}</span>
             </div>
           </div>
 
-          <div class="flex justify-between text-2xl font-bold text-gold-925-500">
+          <div class="flex justify-between text-2xl font-bold text-brand-blue-500">
             <span>Total:</span>
             <span>${{ (total | number: '1.0-0') }}</span>
           </div>
 
-          <div class="mt-4 text-xs text-silver-950-600 text-center">
+          <div class="mt-4 text-xs text-neutral-600 text-center">
             💳 Pagos seguros con Webpay
             <br>
             🔒 Tus datos están protegidos
@@ -171,47 +171,47 @@
     <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
       <div class="text-center">
         <div class="mb-6">
-          <svg class="w-24 h-24 mx-auto text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg class="w-24 h-24 mx-auto text-brand-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path>
           </svg>
         </div>
-        <h1 class="font-serif text-4xl font-bold text-jewel-dark mb-4">¡Pedido Confirmado!</h1>
-        <p class="text-xl text-silver-950-600 mb-8">
+        <h1 class="font-serif text-4xl font-bold text-brand-green-dark mb-4">¡Pedido Confirmado!</h1>
+        <p class="text-xl text-neutral-600 mb-8">
           Tu pedido ha sido recibido correctamente
         </p>
 
-        <div class="bg-silver-950-100 p-6 rounded-lg mb-8">
-          <p class="text-sm text-silver-950-600 mb-2">Número de Pedido</p>
-          <p class="font-serif text-2xl font-bold text-jewel-dark">{{ orderNumber }}</p>
+        <div class="bg-neutral-100 p-6 rounded-lg mb-8">
+          <p class="text-sm text-neutral-600 mb-2">Número de Pedido</p>
+          <p class="font-serif text-2xl font-bold text-brand-green-dark">{{ orderNumber }}</p>
         </div>
 
         <div class="space-y-4 text-left max-w-md mx-auto mb-8">
           <div class="flex items-start">
             <span class="text-2xl mr-4">📧</span>
             <div>
-              <p class="font-medium text-jewel-dark">Confirmación por Email</p>
-              <p class="text-sm text-silver-950-600">Recibirás un email con los detalles de tu pedido</p>
+              <p class="font-medium text-brand-green-dark">Confirmación por Email</p>
+              <p class="text-sm text-neutral-600">Recibirás un email con los detalles de tu pedido</p>
             </div>
           </div>
           <div class="flex items-start">
             <span class="text-2xl mr-4">🚚</span>
             <div>
-              <p class="font-medium text-jewel-dark">Envío en Proceso</p>
-              <p class="text-sm text-silver-950-600">Te contactaremos para confirmar la entrega</p>
+              <p class="font-medium text-brand-green-dark">Envío en Proceso</p>
+              <p class="text-sm text-neutral-600">Te contactaremos para confirmar la entrega</p>
             </div>
           </div>
           <div class="flex items-start">
             <span class="text-2xl mr-4">💬</span>
             <div>
-              <p class="font-medium text-jewel-dark">¿Preguntas?</p>
-              <p class="text-sm text-silver-950-600">Contáctanos a info&#64;joyeriarous.cl</p>
+              <p class="font-medium text-brand-green-dark">¿Preguntas?</p>
+              <p class="text-sm text-neutral-600">Contáctanos a info&#64;joyeriarous.cl</p>
             </div>
           </div>
         </div>
 
         <button
           (click)="continueToHome()"
-          class="px-8 py-3 bg-gold-925-500 text-white rounded-lg hover:bg-gold-925-600 transition-colors font-semibold"
+          class="px-8 py-3 bg-brand-blue-500 text-white rounded-lg hover:bg-brand-blue-600 transition-colors font-semibold btn btn-primary"
         >
           Volver al Inicio
         </button>
